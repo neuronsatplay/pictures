@@ -1,8 +1,8 @@
 {
   "collection": "Neurons at Play animal library",
-  "updated": "2026-10-15",
+  "updated": "2026-11-29",
   "repository_path": "animals",
-  "asset_count": 225,
+  "asset_count": 245,
   "requirements": {
     "animals_per_image": 1,
     "transparent_background": true,
@@ -62,6 +62,20 @@
       "format": "PNG RGBA",
       "bytes": 1307590,
       "sha256": "93180260DA5A4033D4B4F2458DB81FA31C31A494DD0F59F99D92BFEA06EC7079",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "american-bison",
+      "file": "animals/american-bison.png",
+      "label": "American bison",
+      "group": "Mammals",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1312,
+      "height": 1199,
+      "format": "PNG RGBA",
+      "bytes": 1310883,
+      "sha256": "20F4B78B178486C621C152AC7D96303B7FA97EDF6262E76435AD90F500D4B218",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -188,6 +202,20 @@
       "format": "PNG RGBA",
       "bytes": 1963407,
       "sha256": "60CCC3C36C034513AFF5E1599969873F5C01183E1C649E35BCF8DC8FE209DE5F",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "bald-eagle",
+      "file": "animals/bald-eagle.png",
+      "label": "Bald eagle",
+      "group": "Birds",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 933540,
+      "sha256": "3998EACEE00B9C5BCDE06887B588856F7B59D081CE0F0A2B364869370F25160D",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -332,6 +360,20 @@
       "transparent_background": true
     },
     {
+      "id": "black-rhinoceros",
+      "file": "animals/black-rhinoceros.png",
+      "label": "Black rhinoceros",
+      "group": "Mammals",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1312,
+      "height": 1199,
+      "format": "PNG RGBA",
+      "bytes": 1075477,
+      "sha256": "200B8858BEBE9B39E8C6BD64BE107CA3CB19EC3EFF5F019681D84CDDEC265870",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "black-spider-monkey",
       "file": "animals/black-spider-monkey.png",
       "label": "Black spider monkey",
@@ -384,6 +426,20 @@
       "format": "PNG RGBA",
       "bytes": 1974032,
       "sha256": "5D46E223CD5B6CDF5D7F49DD5C26FF4EF7C05C7EFBBB037CF081FC32CA94D67A",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "blue-mussel",
+      "file": "animals/blue-mussel.png",
+      "label": "Blue mussel",
+      "group": "Ocean",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1263,
+      "height": 1246,
+      "format": "PNG RGBA",
+      "bytes": 878901,
+      "sha256": "D60886D81EEB936F1426ECBC2D63C2866C7C272145D44C481CF0F4B195EF004B",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -682,6 +738,20 @@
       "transparent_background": true
     },
     {
+      "id": "cockatiel",
+      "file": "animals/cockatiel.png",
+      "label": "Cockatiel",
+      "group": "Birds",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 787567,
+      "sha256": "9375F0F0D2A23A9243FAE6469D0C4034B62C7FA94383391767A6FED392AE5C3C",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "coconut-crab",
       "file": "animals/coconut-crab.png",
       "label": "coconut crab",
@@ -892,6 +962,20 @@
       "transparent_background": true
     },
     {
+      "id": "domestic-donkey",
+      "file": "animals/domestic-donkey.png",
+      "label": "Domestic donkey",
+      "group": "Mammals",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 832357,
+      "sha256": "E42594FA1359AF4D1197CA3B095F550FC098CEC292D8B6CCE1AD7529F2C26D42",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "douc-langur",
       "file": "animals/douc-langur.png",
       "label": "Red-shanked douc langur",
@@ -976,6 +1060,20 @@
       "transparent_background": true
     },
     {
+      "id": "emu",
+      "file": "animals/emu.png",
+      "label": "Emu",
+      "group": "Birds",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 845461,
+      "sha256": "A659736382F0C32EAEA11FE92EAF085DFE9FC78CC4D117C655EF1C2333109323",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "ermine",
       "file": "animals/ermine.png",
       "label": "Ermine",
@@ -1000,6 +1098,20 @@
       "format": "PNG RGBA",
       "bytes": 1651606,
       "sha256": "ECA2115AE7066DE9A2F086E40F00E73F9F6F8608DE088D18623B22330ABDCF5F",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "european-rabbit",
+      "file": "animals/european-rabbit.png",
+      "label": "European rabbit",
+      "group": "Mammals",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 939433,
+      "sha256": "3E26BC79496DB513AE2BB0F69427B9CCA1C34C2F123DA96B8B55B73A5D1C600F",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -1084,6 +1196,20 @@
       "format": "PNG RGBA",
       "bytes": 1404557,
       "sha256": "7997A2C6F81DF6A08462A8C9B96866C5ED6176EACB0169BBCC648CFD551E6012",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "frilled-lizard",
+      "file": "animals/frilled-lizard.png",
+      "label": "Frilled lizard",
+      "group": "Reptiles",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1312,
+      "height": 1199,
+      "format": "PNG RGBA",
+      "bytes": 1260087,
+      "sha256": "6FF870C63073CF0BBFD7D97B61CC36246CB629F0569D3AAB33D75C0096A4807E",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -1210,6 +1336,20 @@
       "format": "PNG RGBA",
       "bytes": 904722,
       "sha256": "91078F1E06FB238168DC4931AE86A3C0E0D33E734773A9729ABAF3244932CC22",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "greater-roadrunner",
+      "file": "animals/greater-roadrunner.png",
+      "label": "Greater roadrunner",
+      "group": "Birds",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 931676,
+      "sha256": "DD3328AFE5CF3515E1E7FAFFCD59403CC742B522269CB3FE966EBA8D883D7360",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -1364,6 +1504,20 @@
       "format": "PNG RGBA",
       "bytes": 344182,
       "sha256": "351C782DC687AB58FC5125BCCD8FE77B8F0616795A189F66F580741201BD5180",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "honey-badger",
+      "file": "animals/honey-badger.png",
+      "label": "Honey badger",
+      "group": "Mammals",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG RGBA",
+      "bytes": 1705762,
+      "sha256": "5589903352852FEDBF8B1D2294B39B7D3CE221B5C1B8363160D3D51D4C48D0C1",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -1732,6 +1886,20 @@
       "transparent_background": true
     },
     {
+      "id": "llama",
+      "file": "animals/llama.png",
+      "label": "Llama",
+      "group": "Mammals",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 859746,
+      "sha256": "BEB85449704759DA0F9757A459E67788CCE82EAE60E281AFD718AFF8848F0AC1",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "lobster",
       "file": "animals/lobster.png",
       "label": "Lobster",
@@ -1914,6 +2082,20 @@
       "transparent_background": true
     },
     {
+      "id": "monarch-butterfly",
+      "file": "animals/monarch-butterfly.png",
+      "label": "Monarch butterfly",
+      "group": "Insects",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1261,
+      "height": 1247,
+      "format": "PNG RGBA",
+      "bytes": 1025900,
+      "sha256": "9240F6A63938F7DC507DDE20FFB0C8BD41CC325D290194450A74EE20E0D908F8",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "monkey",
       "file": "animals/monkey.png",
       "label": "Monkey",
@@ -2008,6 +2190,20 @@
       "format": "PNG RGBA",
       "bytes": 1288411,
       "sha256": "35D810D833A26B2A8246C3F871983BEC7209A00B3E111C24FC3513217BEB1E29",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "northern-cardinal",
+      "file": "animals/northern-cardinal.png",
+      "label": "Northern cardinal",
+      "group": "Birds",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 794629,
+      "sha256": "68CD704A9E3776F2AB18A3BEA8D9FF6CD532AC24107B108813690A6D7BC1E0A5",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -2148,6 +2344,20 @@
       "format": "PNG RGBA",
       "bytes": 1129406,
       "sha256": "808B2C61EE4197F87C3ED9CE76F4EA5D2D5CDE39A2FCCD63E87D1C98DDF918CC",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "pacific-blue-tang",
+      "file": "animals/pacific-blue-tang.png",
+      "label": "Pacific blue tang",
+      "group": "Ocean",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG RGBA",
+      "bytes": 1426634,
+      "sha256": "70F4A78D319E7C0BCBAC2880D0D12B37DD0688CE31ADC293B1A3D0EB1CC7EE56",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -2488,6 +2698,20 @@
       "transparent_background": true
     },
     {
+      "id": "ring-tailed-lemur",
+      "file": "animals/ring-tailed-lemur.png",
+      "label": "Ring-tailed lemur",
+      "group": "Mammals",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1263,
+      "height": 1245,
+      "format": "PNG RGBA",
+      "bytes": 1368986,
+      "sha256": "506F012F5FFFDD60FCB0F0D25E2D621236050D93B93B44BDD03FE9B6A0A94E45",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "rock-ptarmigan",
       "file": "animals/rock-ptarmigan.png",
       "label": "Rock ptarmigan",
@@ -2512,6 +2736,20 @@
       "format": "PNG RGBA",
       "bytes": 713500,
       "sha256": "99781DE011F683F743D79C9EA0DD3758859D5E489D5C60984E4872CCF37A1A43",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "ruby-throated-hummingbird",
+      "file": "animals/ruby-throated-hummingbird.png",
+      "label": "Ruby-throated hummingbird",
+      "group": "Birds",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1010722,
+      "sha256": "722875D5C4CC1A107E78992E45256538B0AF68BCF13D1D71D260663DAF2D8FE6",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -2880,6 +3118,20 @@
       "transparent_background": true
     },
     {
+      "id": "striped-skunk",
+      "file": "animals/striped-skunk.png",
+      "label": "Striped skunk",
+      "group": "Mammals",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1466020,
+      "sha256": "859DE0E526801C272339980641FEA3EB0E3224F28ACB8A59B25CABB2318DB7DA",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "sugar-glider",
       "file": "animals/sugar-glider.png",
       "label": "sugar glider",
@@ -2978,6 +3230,20 @@
       "transparent_background": true
     },
     {
+      "id": "thorny-devil",
+      "file": "animals/thorny-devil.png",
+      "label": "Thorny devil",
+      "group": "Reptiles",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1312,
+      "height": 1199,
+      "format": "PNG RGBA",
+      "bytes": 1061825,
+      "sha256": "E5F0CD03D80724DC9BC9B54D09EF07E403C5A684565A0CCE310D5A04F732388B",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "tiger",
       "file": "animals/tiger.png",
       "label": "Tiger",
@@ -3016,6 +3282,20 @@
       "format": "PNG RGBA",
       "bytes": 327254,
       "sha256": "3B2B329A80ACD80E2461EBA9848A34C248B255E8CE9E0C88E9F88ED9F9347637",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "vampire-squid",
+      "file": "animals/vampire-squid.png",
+      "label": "Vampire squid",
+      "group": "Ocean",
+      "batch": "additional-animals-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 998329,
+      "sha256": "302BFECCAD7ECBB86CD69E0A1A024C8407FAFAA0D83AC53E7533D972FB871F33",
       "animals_per_image": 1,
       "transparent_background": true
     },
