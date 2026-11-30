@@ -1,8 +1,8 @@
 {
   "collection": "Neurons at Play animal library",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "repository_path": "animals",
-  "asset_count": 245,
+  "asset_count": 285,
   "requirements": {
     "animals_per_image": 1,
     "transparent_background": true,
@@ -52,6 +52,48 @@
       "transparent_background": true
     },
     {
+      "id": "african-civet",
+      "file": "animals/african-civet.png",
+      "label": "African civet",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1263,
+      "height": 1246,
+      "format": "PNG RGBA",
+      "bytes": 1106436,
+      "sha256": "3B4CCF301A7EB4209B24DA3ED9FB9681708F9C4258B7125FE2A33BF82561ED82",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "african-fish-eagle",
+      "file": "animals/african-fish-eagle.png",
+      "label": "African fish eagle",
+      "group": "Safari birds",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 862480,
+      "sha256": "DA51BE090DC7E50B6446A1842D3FB1CC36F9A073A90603B116F6A07664514880",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "african-leopard",
+      "file": "animals/african-leopard.png",
+      "label": "African leopard",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1013113,
+      "sha256": "466216B3B72BE9595CCFC5440450257DDC8E3505C2AC0ABBD3485A495CEB309E",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "african-wild-dog",
       "file": "animals/african-wild-dog.png",
       "label": "African wild dog",
@@ -62,6 +104,20 @@
       "format": "PNG RGBA",
       "bytes": 1307590,
       "sha256": "93180260DA5A4033D4B4F2458DB81FA31C31A494DD0F59F99D92BFEA06EC7079",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "american-alligator",
+      "file": "animals/american-alligator.png",
+      "label": "American alligator",
+      "group": "Reptiles",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1261,
+      "height": 1247,
+      "format": "PNG RGBA",
+      "bytes": 690397,
+      "sha256": "9094AA181BA5999EC778D5123F6B1A229A719E9A52E475B2FE5CE186C5881AB1",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -80,6 +136,20 @@
       "transparent_background": true
     },
     {
+      "id": "american-black-bear",
+      "file": "animals/american-black-bear.png",
+      "label": "American black bear",
+      "group": "Mammals",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 923252,
+      "sha256": "B0E42A7A4E4EA39E57E196AE14B6FB5C0FEFD97DE1ADE7F2D3B45460C8033815",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "american-bullfrog",
       "file": "animals/american-bullfrog.png",
       "label": "american bullfrog",
@@ -90,6 +160,20 @@
       "format": "PNG RGBA",
       "bytes": 1665984,
       "sha256": "BA47EE4A46F5426B8AB0D16391C671A8CC7F5DD23715ACCC33A7BFD08D4B25A7",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "american-pika",
+      "file": "animals/american-pika.png",
+      "label": "American pika",
+      "group": "Mammals",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1378583,
+      "sha256": "73391CD0F9BAF24DAB26184D6B3E732422951B872E2F957E8D61FB6C02C26CE5",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -248,6 +332,20 @@
       "transparent_background": true
     },
     {
+      "id": "barn-swallow",
+      "file": "animals/barn-swallow.png",
+      "label": "Barn swallow",
+      "group": "Birds",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 719008,
+      "sha256": "A96065493ED9286F105798F616FE0A5425D3134E8D26815B9BD1FFFBD84F17D6",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "bat-eared-fox",
       "file": "animals/bat-eared-fox.png",
       "label": "Bat-eared fox",
@@ -360,6 +458,20 @@
       "transparent_background": true
     },
     {
+      "id": "black-mamba",
+      "file": "animals/black-mamba.png",
+      "label": "Black mamba",
+      "group": "Safari reptiles",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 699044,
+      "sha256": "408C790E8F6B1AF856CC8E6BAA440750CC0EEA270AEFAE5E94CF16B6B2144B4A",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "black-rhinoceros",
       "file": "animals/black-rhinoceros.png",
       "label": "Black rhinoceros",
@@ -398,6 +510,20 @@
       "format": "PNG RGBA",
       "bytes": 1117974,
       "sha256": "A37E4518369E85646E211823603F458BF5D64E72701CCBD49C84127421ADF2F1",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "blue-footed-booby",
+      "file": "animals/blue-footed-booby.png",
+      "label": "Blue-footed booby",
+      "group": "Birds",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 836459,
+      "sha256": "83908828E85980312160BBDB460CCDBDD66E577214FDBBFDCB03506F68B1998E",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -626,6 +752,20 @@
       "transparent_background": true
     },
     {
+      "id": "caracal",
+      "file": "animals/caracal.png",
+      "label": "Caracal",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 983620,
+      "sha256": "40D0C07572D40868003BAC0913092EC10C8680733052BE88A1CF72DCB1B28AE6",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "caribou",
       "file": "animals/caribou.png",
       "label": "Caribou",
@@ -650,6 +790,20 @@
       "format": "PNG RGBA",
       "bytes": 937851,
       "sha256": "1735460B7AE1D5EBEED0925A9AF1E9BB324EFB1D40F4B18DF8F2834A072D92C2",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "chacma-baboon",
+      "file": "animals/chacma-baboon.png",
+      "label": "Chacma baboon",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1558173,
+      "sha256": "AD5DC6E79AAEE91DBCED0BD5AB182DC9104800A2A5BF302F52B038A12CE32DAB",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -682,6 +836,20 @@
       "transparent_background": true
     },
     {
+      "id": "chicken",
+      "file": "animals/chicken.png",
+      "label": "Chicken",
+      "group": "Birds",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 984690,
+      "sha256": "4F751B5F79FD066F1D185738EEC20617A9FB212FC15CAAF5706354134B107139",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "chimpanzee",
       "file": "animals/chimpanzee.png",
       "label": "Chimpanzee",
@@ -706,6 +874,20 @@
       "format": "PNG RGBA",
       "bytes": 2054684,
       "sha256": "2C8C268374B2B088B376FF08C2FF7C95DE962CBF6FD3A100EC7762619431A55E",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "chinese-giant-salamander",
+      "file": "animals/chinese-giant-salamander.png",
+      "label": "Chinese giant salamander",
+      "group": "Amphibians",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1262,
+      "height": 1246,
+      "format": "PNG RGBA",
+      "bytes": 726296,
+      "sha256": "790AFEC18B888BC537E577F62297217913865787C49DF51391FE521F61AC54D1",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -794,6 +976,34 @@
       "transparent_background": true
     },
     {
+      "id": "common-warthog",
+      "file": "animals/common-warthog.png",
+      "label": "Common warthog",
+      "group": "Mammals",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1283426,
+      "sha256": "8BCB2C0A0AE0928853B041867F711A4BF8BFA5A13515ED532FD467C9E70D0BB5",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "common-waterbuck",
+      "file": "animals/common-waterbuck.png",
+      "label": "Common waterbuck",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1003363,
+      "sha256": "E8384946FB16EDE853289AD6C346585E5959ACE82EBCCF9056EC4375F48EF11D",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "cotton-top-tamarin",
       "file": "animals/cotton-top-tamarin.png",
       "label": "Cotton-top tamarin",
@@ -825,29 +1035,27 @@
       "id": "cow",
       "file": "animals/cow.png",
       "label": "cow",
-      "group": null,
-      "batch": "first-four-additions",
       "width": 1254,
       "height": 1254,
       "format": "PNG RGBA",
       "bytes": 1186158,
       "sha256": "17E01A91194DA3C1583E0148D14F4341A197277A8EC1A9BBB8524249422DAEBD",
       "animals_per_image": 1,
-      "transparent_background": true
+      "transparent_background": true,
+      "batch": "first-four-additions"
     },
     {
       "id": "crab",
       "file": "animals/crab.png",
       "label": "crab",
-      "group": null,
-      "batch": "first-four-additions",
       "width": 1254,
       "height": 1254,
       "format": "PNG RGBA",
       "bytes": 1295699,
       "sha256": "BA892D4894C074AE98EA2E26874E30265D34520758131DB9CCF34FB455B239FE",
       "animals_per_image": 1,
-      "transparent_background": true
+      "transparent_background": true,
+      "batch": "first-four-additions"
     },
     {
       "id": "crested-porcupine",
@@ -923,15 +1131,14 @@
       "id": "dog",
       "file": "animals/dog.png",
       "label": "dog",
-      "group": null,
-      "batch": "first-four-additions",
       "width": 1254,
       "height": 1254,
       "format": "PNG RGBA",
       "bytes": 1252638,
       "sha256": "6442872B4350CB46B11931AF2D073BA086A428D74A8BA79B828E18DB52B39B6C",
       "animals_per_image": 1,
-      "transparent_background": true
+      "transparent_background": true,
+      "batch": "first-four-additions"
     },
     {
       "id": "dolphin",
@@ -1028,6 +1235,20 @@
       "format": "PNG RGBA",
       "bytes": 808642,
       "sha256": "4CA77AA54A57C160ED5A39F84A887768318F7D7AB144B912D1024ADABC1E74B9",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "eastern-tiger-swallowtail",
+      "file": "animals/eastern-tiger-swallowtail.png",
+      "label": "Eastern tiger swallowtail",
+      "group": "Insects",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1128999,
+      "sha256": "FB2CE901875A000F882DA336B4B4823D1932A670CEC3AB718F2041B3BBA6B6F9",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -1172,6 +1393,20 @@
       "transparent_background": true
     },
     {
+      "id": "firefly",
+      "file": "animals/firefly.png",
+      "label": "Firefly",
+      "group": "Insects",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 621345,
+      "sha256": "63C77DCAF6D922569B169F0FAFE3A95052C964E1D62721C2D2BF255C62448FD9",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "flamingo",
       "file": "animals/flamingo.png",
       "label": "Flamingo",
@@ -1182,6 +1417,20 @@
       "format": "PNG RGBA",
       "bytes": 156981,
       "sha256": "1D912DE8F2A2D1CEA2FCF96BBDAE37C1FEAF89209B22E12D452F98D93BB37FB4",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "flying-fish",
+      "file": "animals/flying-fish.png",
+      "label": "Flying fish",
+      "group": "Ocean",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 757090,
+      "sha256": "C67ECEC8105C50B99289E3849A387EDF388C04546609690C62225C4E713420AF",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -1214,6 +1463,34 @@
       "transparent_background": true
     },
     {
+      "id": "garden-snail",
+      "file": "animals/garden-snail.png",
+      "label": "Garden snail",
+      "group": "Terrestrial invertebrates",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 937006,
+      "sha256": "6C97A3B8C1E2C4B48E468E2053DC36DA196E451CFD1CD9D979C2E539DCFFBC60",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "gemsbok",
+      "file": "animals/gemsbok.png",
+      "label": "Gemsbok",
+      "group": "Mammals",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 721140,
+      "sha256": "9F82B8AB51533C624F5700A62A3C72CB46AF664E47FD86AF001C72146009877F",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "gerenuk",
       "file": "animals/gerenuk.png",
       "label": "Gerenuk",
@@ -1238,6 +1515,34 @@
       "format": "PNG RGBA",
       "bytes": 1524201,
       "sha256": "B1BEC745A45E5E6163DC5253E8FC805C2BD75AD4757CF183E08C429EF5DDDC9A",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "giant-clam",
+      "file": "animals/giant-clam.png",
+      "label": "Giant clam",
+      "group": "Ocean",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1201492,
+      "sha256": "6251A0643ED4DAE5F4F2DBB9238B5E2C6397AC58E897D1C9554ACA2650FB6AC1",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "giant-river-otter",
+      "file": "animals/giant-river-otter.png",
+      "label": "Giant river otter",
+      "group": "Mammals",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1312,
+      "height": 1199,
+      "format": "PNG RGBA",
+      "bytes": 924744,
+      "sha256": "E506E20D4E474DD0C2658698F939625F6150D4371144991FEAD6CB41B7320E1F",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -1294,6 +1599,20 @@
       "format": "PNG RGBA",
       "bytes": 574003,
       "sha256": "DEF526B830F77F223D03F38EF61793E13A691216EFBCE1187FDFAF7794DC1D88",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "golden-pheasant",
+      "file": "animals/golden-pheasant.png",
+      "label": "Golden pheasant",
+      "group": "Birds",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1262,
+      "height": 1246,
+      "format": "PNG RGBA",
+      "bytes": 834604,
+      "sha256": "F7451BD5B58338164D2B708F9FFA976BDA735ACCD1EA6A30FD644389C165A40A",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -1396,6 +1715,20 @@
       "transparent_background": true
     },
     {
+      "id": "grey-crowned-crane",
+      "file": "animals/grey-crowned-crane.png",
+      "label": "Grey crowned crane",
+      "group": "Safari birds",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 728366,
+      "sha256": "3C412A111AD145B65D317887F1960C1B0099E9A1010704E011ADCF5856F80E9B",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "guinea-pig",
       "file": "animals/guinea-pig.png",
       "label": "guinea pig",
@@ -1480,6 +1813,20 @@
       "transparent_background": true
     },
     {
+      "id": "helmeted-guineafowl",
+      "file": "animals/helmeted-guineafowl.png",
+      "label": "Helmeted guineafowl",
+      "group": "Safari birds",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 893860,
+      "sha256": "8515A171D7702D2682D1123521356FA7CA9E3D8016A238D134AC83ABBBC5EF5E",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "hermit-crab",
       "file": "animals/hermit-crab.png",
       "label": "Hermit crab",
@@ -1490,6 +1837,20 @@
       "format": "PNG RGBA",
       "bytes": 1236559,
       "sha256": "EEE4D33EE6268FEDB528A31E2C124E306F0051D200C17576B6FDDFD27A103050",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "hildebrandts-starling",
+      "file": "animals/hildebrandts-starling.png",
+      "label": "Hildebrandt's starling",
+      "group": "Safari birds",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 864870,
+      "sha256": "9F964DA543513ACA3177422351BC9F39E010A985CDF4446611C83F6DDF63B790",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -1718,6 +2079,20 @@
       "transparent_background": true
     },
     {
+      "id": "kirks-dik-dik",
+      "file": "animals/kirks-dik-dik.png",
+      "label": "Kirk's dik-dik",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 774824,
+      "sha256": "BD82DE647B8DD5A3568787EB3800A55CD85ABE0F326E641D177E512EA4C852D1",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "kiwi",
       "file": "animals/kiwi.png",
       "label": "kiwi",
@@ -1858,6 +2233,34 @@
       "transparent_background": true
     },
     {
+      "id": "leopard-tortoise",
+      "file": "animals/leopard-tortoise.png",
+      "label": "Leopard tortoise",
+      "group": "Safari reptiles",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1330398,
+      "sha256": "275C76DBFDF2442E72944CC72CC5CB97C978E657FDE97EF143D1D3658818D7F9",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "lilac-breasted-roller",
+      "file": "animals/lilac-breasted-roller.png",
+      "label": "Lilac-breasted roller",
+      "group": "Safari birds",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 769065,
+      "sha256": "33F5A9E2D04C0E667799DC6E5D5F232BD097F44CA43C15C002612FADB9661E97",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "lion",
       "file": "animals/lion.png",
       "label": "Lion",
@@ -1938,6 +2341,20 @@
       "format": "PNG RGBA",
       "bytes": 1276097,
       "sha256": "FF4426FBE9D03FD143F2255BD9725EFBA3EC455C41A21B303811C54A7F3D2346",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "mallard",
+      "file": "animals/mallard.png",
+      "label": "Mallard",
+      "group": "Birds",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 901490,
+      "sha256": "11927ABD2D525BCFEC2744A8EF226DBB5975424533E53E549D910AC4EE228E85",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -2194,6 +2611,20 @@
       "transparent_background": true
     },
     {
+      "id": "nile-monitor",
+      "file": "animals/nile-monitor.png",
+      "label": "Nile monitor",
+      "group": "Safari reptiles",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 583646,
+      "sha256": "EA63FF25B69EEC95CC70422659B7AECB6AFE379CAC2F5C97201B44C476166A63",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "northern-cardinal",
       "file": "animals/northern-cardinal.png",
       "label": "Northern cardinal",
@@ -2218,6 +2649,20 @@
       "format": "PNG RGBA",
       "bytes": 1648334,
       "sha256": "323B7AAF804DFD1640B75A6823AB52791D6BBEB87560CEE15A19EDC707232B41",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "nyala",
+      "file": "animals/nyala.png",
+      "label": "Nyala",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 994710,
+      "sha256": "EDD6D2476EF29983A36C9FBFE0CCD50C680AE6897A16BE11D9AFABC4BBE6ADB0",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -2337,15 +2782,14 @@
       "id": "owl",
       "file": "animals/owl.png",
       "label": "owl",
-      "group": null,
-      "batch": "first-four-additions",
       "width": 1254,
       "height": 1254,
       "format": "PNG RGBA",
       "bytes": 1129406,
       "sha256": "808B2C61EE4197F87C3ED9CE76F4EA5D2D5CDE39A2FCCD63E87D1C98DDF918CC",
       "animals_per_image": 1,
-      "transparent_background": true
+      "transparent_background": true,
+      "batch": "first-four-additions"
     },
     {
       "id": "pacific-blue-tang",
@@ -2670,6 +3114,20 @@
       "transparent_background": true
     },
     {
+      "id": "red-hartebeest",
+      "file": "animals/red-hartebeest.png",
+      "label": "Red hartebeest",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 691314,
+      "sha256": "85D0B64A8F5CABD15DAE4AFC6A5C808EA7260554323C60056B7334E6975DAFA3",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "red-panda",
       "file": "animals/red-panda.png",
       "label": "Red panda",
@@ -2712,6 +3170,20 @@
       "transparent_background": true
     },
     {
+      "id": "rock-hyrax",
+      "file": "animals/rock-hyrax.png",
+      "label": "Rock hyrax",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1225948,
+      "sha256": "E87CFCBFEE8AD351FA0F774B885F386D741D63B6BE4081754353EBF070467EFC",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "rock-ptarmigan",
       "file": "animals/rock-ptarmigan.png",
       "label": "Rock ptarmigan",
@@ -2750,6 +3222,34 @@
       "format": "PNG RGBA",
       "bytes": 1010722,
       "sha256": "722875D5C4CC1A107E78992E45256538B0AF68BCF13D1D71D260663DAF2D8FE6",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "sable-antelope",
+      "file": "animals/sable-antelope.png",
+      "label": "Sable antelope",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 782699,
+      "sha256": "001BA40E3E212E331F69B4DE7EE5F94D93FD787551931C786C9014AAF8AEB8DA",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "saddle-billed-stork",
+      "file": "animals/saddle-billed-stork.png",
+      "label": "Saddle-billed stork",
+      "group": "Safari birds",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 391456,
+      "sha256": "943565CF08D878C8578E57D313FF19CFC8BB3857222A7D525197CD995B6DFA27",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -2918,6 +3418,20 @@
       "format": "PNG RGBA",
       "bytes": 1120818,
       "sha256": "B993E9EB430549A595302FFED30973F1D8CB3F7F2444B9BDA3033CA613EE0AC2",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "siberian-musk-deer",
+      "file": "animals/siberian-musk-deer.png",
+      "label": "Siberian musk deer",
+      "group": "Mammals",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1167670,
+      "sha256": "ABC7A188A5F8DC96B40DAAA731F508185907FED9D17CBF0D9B9B21969B54D1C5",
       "animals_per_image": 1,
       "transparent_background": true
     },
@@ -3258,6 +3772,20 @@
       "transparent_background": true
     },
     {
+      "id": "tuatara",
+      "file": "animals/tuatara.png",
+      "label": "Tuatara",
+      "group": "Reptiles",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG RGBA",
+      "bytes": 1495080,
+      "sha256": "F6F63B60E2C03BAC9EDF0BF51173E5C3328A8DBDBEDA12B7AF21164CDD0D94DE",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "tufted-capuchin",
       "file": "animals/tufted-capuchin.png",
       "label": "Tufted capuchin",
@@ -3328,6 +3856,20 @@
       "transparent_background": true
     },
     {
+      "id": "virginia-opossum",
+      "file": "animals/virginia-opossum.png",
+      "label": "Virginia opossum",
+      "group": "Mammals",
+      "batch": "additional-animals-second-20-2026-11-29",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1077141,
+      "sha256": "3987370F8086243F2C0B1CD9388C53CFF5B10D7795D49B5F5C58A1583E7361C8",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
       "id": "walrus",
       "file": "animals/walrus.png",
       "label": "Walrus",
@@ -3380,6 +3922,20 @@
       "format": "PNG RGBA",
       "bytes": 1601667,
       "sha256": "E83DA3523B890FE5215DA141D7D845FC463599296260E50EA3BDB9893658373A",
+      "animals_per_image": 1,
+      "transparent_background": true
+    },
+    {
+      "id": "white-tailed-mongoose",
+      "file": "animals/white-tailed-mongoose.png",
+      "label": "White-tailed mongoose",
+      "group": "Safari mammals",
+      "batch": "safari-animals-20-2026-11-30",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "bytes": 1033128,
+      "sha256": "77A7C01337AFCE4A1E9369E752F8663D4C98B9DB54C0DE6D88874ED4CC3290F6",
       "animals_per_image": 1,
       "transparent_background": true
     },
